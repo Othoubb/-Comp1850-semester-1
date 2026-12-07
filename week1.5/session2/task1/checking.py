@@ -14,6 +14,11 @@ class Point:
         """
         Creates a Point, given x & y coordinates.
         """
+        if not isinstance (x,(str)):
+            raise TypeError("x should be a string")
+        
+        if not isinstance (y,(str)):
+                    raise TypeError("y should be a string")
         self.x = x
         self.y = y
 
@@ -32,5 +37,5 @@ class Point:
 
 # Test program
 
-p = Point("two", "one")
+p = Point(2.5, 1)
 print(p.distance())

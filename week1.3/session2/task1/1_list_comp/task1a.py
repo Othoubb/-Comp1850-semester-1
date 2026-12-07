@@ -9,9 +9,9 @@ print(not_fish)
 
 # write the equivalent for loop to create the not_fish list from animals
 # print your result to verify it is the same
-not_fish = []
+not_fish_2 = []
 for item in animals:
     if item != 'goldfish':
-        not_fish.append(item)
+          not_fish_2.append(item)
 
-print(not_fish)
+print(not_fish_2)

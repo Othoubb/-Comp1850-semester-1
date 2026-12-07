@@ -45,7 +45,7 @@ class Circle:
 
         Radius must always be supplied. Centre coordinates are optional
         but should be provided as a Point object. If they are omitted, the
-        circle will be centred at the origin.
+        circle will be centred at the origin.                            
         """
         self.radius = radius
         self.centre = centre

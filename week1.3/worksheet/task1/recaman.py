@@ -5,7 +5,15 @@ L = int(input("Length of sequence: ")) # this should be your only input
 
 # Your code for the Recaman Sequence
 # You should store the sequence in an appropriate data structure named 'sequence'
+sequence = [0]
 
+for k in range(1, L):
+    next_num = sequence[-1] - k
+
+    if next_num > 0 and next_num not in sequence:
+        sequence.append(next_num)
+    else:
+        sequence.append(sequence[-1] + k)
 
 # You may wish to use further output for testing purposes while you develop your code
 

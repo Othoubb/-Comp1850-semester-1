@@ -6,7 +6,10 @@ class Point:
     """
 
     # Add constructor here
-
+def __inlet__(self,x_coordinate, y_coordinate):
+    """Initialise apoint with x and y coordinates."""
+    self.x = x_coordinate
+    self.y = y_coordinate
     # Add distance() method here
 
     # Add distance_to() method here
