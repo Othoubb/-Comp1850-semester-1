@@ -12,7 +12,7 @@ Now we can consider how to write functions to handle PGM files
 - operations on PGM image data
 
 This is a more modular way to program
-- we design a "toolkit" of functions that we can use
+- we design a  "toolkit" of functions that we can use
 
 The `readPGM()` function is implemented
 - this basic implementation does no validation or error checking
